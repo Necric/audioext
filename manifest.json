@@ -1,0 +1,7 @@
+{
+  "name": "Audio Embed Player",
+  "version": "1.0.0",
+  "description": "Adds a play button for embedded audio files in chat messages",
+  "author": "You",
+  "entry": "audio-embed-player.js"
+}
